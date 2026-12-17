@@ -1,0 +1,15 @@
+sensor_fusion_node:
+  ros__parameters:
+    use_gyro: true
+    publish_tf: false          # TurtleBot3 already publishes odom -> base_footprint
+    world_frame: odom
+    base_frame: base_footprint
+    max_dt: 0.5                # s; longer gaps re-initialise the filter
+    process_noise:
+      linear_accel: 0.5        # m/s^2
+      angular_accel: 1.0       # rad/s^2
+    # Used only when a message reports zero covariance (Gazebo plugins do).
+    default_variance:
+      wheel_v: 0.01            # (m/s)^2
+      wheel_omega: 0.05        # (rad/s)^2; wheel yaw rate suffers from slip
+      gyro_omega: 0.0004       # (rad/s)^2
