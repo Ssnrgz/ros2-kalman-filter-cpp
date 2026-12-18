@@ -1,7 +1,6 @@
 # sensor_fusion_cpp — Odometri + IMU EKF (ROS 2 Humble)
 
 [![CI](https://github.com/Ssnrgz/ros2-kalman-filter-cpp/actions/workflows/ci.yml/badge.svg)](https://github.com/Ssnrgz/ros2-kalman-filter-cpp/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Diferansiyel sürüşlü robotlar için C++17 ve Eigen ile sıfırdan yazılmış bir **Genişletilmiş Kalman Filtresi**. Tekerlek odometrisinin hız ölçümlerini IMU jiroskobuyla birleştirir ve `/odometry/filtered` yayınlar. `robot_localization` gibi hazır bir paket kullanılmadı.
 
