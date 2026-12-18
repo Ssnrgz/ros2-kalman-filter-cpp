@@ -1,4 +1,4 @@
-// Copyright 2026 Ssnrgz. MIT License.
+// Copyright 2026 Ssnrgz.
 #include "sensor_fusion_cpp/ekf.hpp"
 
 #include <cmath>

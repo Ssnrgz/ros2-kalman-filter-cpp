@@ -1,4 +1,4 @@
-// Copyright 2026 Ssnrgz. MIT License.
+// Copyright 2026 Ssnrgz.
 //
 // fusion_node: wheel odometry + IMU gyro -> EKF -> /odometry/filtered.
 
