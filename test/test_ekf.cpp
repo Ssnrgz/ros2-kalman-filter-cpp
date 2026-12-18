@@ -1,4 +1,4 @@
-// Copyright 2026 Ssnrgz. MIT License.
+// Copyright 2026 Ssnrgz.
 #include <gtest/gtest.h>
 
 #include <cmath>
